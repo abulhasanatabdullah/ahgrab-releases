@@ -1,22 +1,22 @@
 {
-    "versionCode":  11,
-    "versionName":  "0.4.4",
-    "notes":  "অনেক লিংক একসাথে, পপআপে ফাইল ডাউনলোড আর upload, আর অনেক সমস্যা ঠিক।",
+    "versionCode":  12,
+    "versionName":  "0.4.5",
+    "notes":  "ব্রাউজে আগে হোম পাতা, private ট্যাব আরো ভালো, ডাউনলোডের অগ্রগতি ঠিক।",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.4/SnapGrab.apk",
-                                   "sha256":  "1cdfc20569b4c81865e19928b7f17406adf1417c4c3da20defaef1605af28ccb",
-                                   "sizeBytes":  24585607
+                                   "url":  "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.5/SnapGrab.apk",
+                                   "sha256":  "2c1f3b253987e2df3ecf7e6b36392d43a63e514b63ea2c2326c36c3c30aa7b0b",
+                                   "sizeBytes":  24586047
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.4/SnapGrab-purono-phone-32bit.apk",
-                                     "sha256":  "d356e521903321b3642e644659d865f136c95969c8e2643386d750d11c3b25da",
-                                     "sizeBytes":  22944213
+                                     "url":  "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.5/SnapGrab-purono-phone-32bit.apk",
+                                     "sha256":  "ad59eeeb1670cdcbd1449e3ca4e2f3661e41e9d624d1a5c9e86cf174db0ee06c",
+                                     "sizeBytes":  22944653
                                  },
                  "x86_64":  {
-                                "url":  "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.4/SnapGrab-emulator-x86_64.apk",
-                                "sha256":  "79eb50e0ff35f074f2de6b6c5106995373b0fa125c426b03b0a14732a6f20ffb",
-                                "sizeBytes":  24485078
+                                "url":  "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.5/SnapGrab-emulator-x86_64.apk",
+                                "sha256":  "b0c7a6d30ae32f99ea879c9896d40653b152553bb048841d779e1d747af3adb5",
+                                "sizeBytes":  24485518
                             }
              }
 }
