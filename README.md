@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="img/icon.png" width="96" height="96" alt="SnapGrab">
+  <img src="img/icon.png" width="96" height="96" alt="AHGrab">
 </p>
 
-<h1 align="center">SnapGrab</h1>
+<h1 align="center">AHGrab</h1>
 
 <p align="center">
   YouTube, Facebook, Instagram, TikTok আর X থেকে ভিডিও ও অডিও (MP3) ডাউনলোডের Android অ্যাপ।<br>
@@ -10,22 +10,22 @@
 </p>
 
 <p align="center">
-  <a href="https://abulhasanatabdullah.github.io/snapgrab-releases/"><b>⬇ ডাউনলোড পেজ</b></a>
+  <a href="https://abulhasanatabdullah.github.io/ahgrab-releases/"><b>⬇ ডাউনলোড পেজ</b></a>
   ·
-  <a href="https://github.com/abulhasanatabdullah/snapgrab-releases/releases/latest">সর্বশেষ রিলিজ</a>
+  <a href="https://github.com/abulhasanatabdullah/ahgrab-releases/releases/latest">সর্বশেষ রিলিজ</a>
   ·
   <a href="https://www.virustotal.com/gui/file/2c1f3b253987e2df3ecf7e6b36392d43a63e514b63ea2c2326c36c3c30aa7b0b">VirusTotal: 0/66</a>
 </p>
 
 <p align="center">
-  <img src="img/shot-home.jpg" width="240" alt="SnapGrab হোম স্ক্রিন">
-  <img src="img/shot-browse.jpg" width="240" alt="SnapGrab ব্রাউজার">
-  <img src="img/shot-dark.jpg" width="240" alt="SnapGrab ডার্ক মোড">
+  <img src="img/shot-home.jpg" width="240" alt="AHGrab হোম স্ক্রিন">
+  <img src="img/shot-browse.jpg" width="240" alt="AHGrab ব্রাউজার">
+  <img src="img/shot-dark.jpg" width="240" alt="AHGrab ডার্ক মোড">
 </p>
 
 ## কী কী আছে
 
-- **শেয়ার করলেই ডাউনলোড** — YouTube, Facebook, Instagram, TikTok বা X-এ ভিডিও দেখতে দেখতে শেয়ার বোতামে SnapGrab বাছলেই কাজ শুরু। লিংক বসিয়েও হয়।
+- **শেয়ার করলেই ডাউনলোড** — YouTube, Facebook, Instagram, TikTok বা X-এ ভিডিও দেখতে দেখতে শেয়ার বোতামে AHGrab বাছলেই কাজ শুরু। লিংক বসিয়েও হয়।
 - **ভিডিও বা শুধু অডিও** — Full HD পর্যন্ত কোয়ালিটি, অথবা শুধু MP3। ফাইলের সাইজ নামানোর আগেই দেখা যায়।
 - **পুরো প্লেলিস্ট একসাথে** — পছন্দের ভিডিওগুলো বেছে একবারেই নামানো যায়।
 - **অ্যাপের ভেতরে ব্রাউজার** — সাইট খুলে ভিডিও চালান, ডাউনলোড বোতাম নিজে থেকে আসবে। Private ট্যাবও আছে।
@@ -37,19 +37,19 @@
 
 ## ডাউনলোড
 
-### 👉 [abulhasanatabdullah.github.io/snapgrab-releases](https://abulhasanatabdullah.github.io/snapgrab-releases/)
+### 👉 [abulhasanatabdullah.github.io/ahgrab-releases](https://abulhasanatabdullah.github.io/ahgrab-releases/)
 
 পেজটা খুলে **ডাউনলোড করুন** বোতামে চাপ দিন।
 
 সরাসরি লিংক, যা সবসময় সর্বশেষ ভার্সন দেয়:
-https://github.com/abulhasanatabdullah/snapgrab-releases/releases/latest/download/SnapGrab.apk
+https://github.com/abulhasanatabdullah/ahgrab-releases/releases/latest/download/AHGrab.apk
 
 | ফাইল | কার জন্য |
 |---|---|
-| **`SnapGrab.apk`** | **প্রায় সবার জন্য। এটাই নিন।** |
-| `SnapGrab-purono-phone-32bit.apk` | শুধু খুব পুরনো ফোনে, যদি উপরেরটা install না হয় |
-| `SnapGrab-emulator-x86_64.apk` | কম্পিউটারের এমুলেটর বা Chromebook |
-| `snapgrab-*-source.zip` | সোর্স কোড, ফোনে লাগে না |
+| **`AHGrab.apk`** | **প্রায় সবার জন্য। এটাই নিন।** |
+| `AHGrab-purono-phone-32bit.apk` | শুধু খুব পুরনো ফোনে, যদি উপরেরটা install না হয় |
+| `AHGrab-emulator-x86_64.apk` | কম্পিউটারের এমুলেটর বা Chromebook |
+| `ahgrab-*-source.zip` | সোর্স কোড, ফোনে লাগে না |
 
 Android 8.0 বা তার পরের ভার্সন লাগবে।
 
@@ -70,7 +70,7 @@ Google Play Protect সতর্ক করলে: অ্যাপটা Play Sto
 70:0F:C1:86:64:48:9C:F2:74:1E:39:92:7C:CE:BE:1B:6E:75:F1:BD:54:6B:24:22:DD:92:5A:D2:DC:4E:85:07
 ```
 
-`apksigner verify --print-certs SnapGrab.apk` চালালে এই মানই আসার কথা। অন্য মান এলে ফাইলটা install করবেন না।
+`apksigner verify --print-certs AHGrab.apk` চালালে এই মানই আসার কথা। অন্য মান এলে ফাইলটা install করবেন না।
 
 ## এই repo সম্পর্কে
 
@@ -78,7 +78,7 @@ Google Play Protect সতর্ক করলে: অ্যাপটা Play Sto
 
 ## সোর্স কোড
 
-অ্যাপটা GNU GPL v3 license-এর অধীনে প্রকাশিত। প্রতিটা release-এর সাথে ওই ভার্সনের পূর্ণ সোর্স কোড (`snapgrab-<version>-source.zip`) দেওয়া থাকে।
+অ্যাপটা GNU GPL v3 license-এর অধীনে প্রকাশিত। প্রতিটা release-এর সাথে ওই ভার্সনের পূর্ণ সোর্স কোড (`ahgrab-<version>-source.zip`) দেওয়া থাকে।
 
 অ্যাপে আরও যা ব্যবহার হয়েছে, নিজ নিজ license-সহ:
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense)
@@ -88,8 +88,8 @@ Google Play Protect সতর্ক করলে: অ্যাপটা Play Sto
 
 ## আমার অন্য অ্যাপ
 
-**[OmniPlay](https://abulhasanatabdullah.github.io/omniplay-releases/)** — সম্পূর্ণ বিজ্ঞাপনহীন ভিডিও ও মিউজিক প্লেয়ার। SnapGrab দিয়ে নামানো ভিডিও সুন্দরভাবে দেখার জন্য।
+**[OmniPlay](https://abulhasanatabdullah.github.io/omniplay-releases/)** — সম্পূর্ণ বিজ্ঞাপনহীন ভিডিও ও মিউজিক প্লেয়ার। AHGrab দিয়ে নামানো ভিডিও সুন্দরভাবে দেখার জন্য।
 
 ---
 
-**English:** SnapGrab is a free, ad-free Android app for downloading video and audio (MP3) from YouTube, Facebook, Instagram, TikTok, X and 1,800+ other sites — share a video to SnapGrab or paste its link, pick a quality, and the file lands in your gallery. Built on on-device yt-dlp; no account, no ads, no tracking of your name, links or videos. Download page: https://abulhasanatabdullah.github.io/snapgrab-releases/ — `SnapGrab.apk` fits almost every phone (Android 8+). Licensed under GPL-3.0; each release includes the full source of that version. Signing certificate SHA-256: `700fc18664489cf2741e39927ccebe1b6e75f1bd546b2422dd925ad2dc4e8507`.
+**English:** AHGrab is a free, ad-free Android app for downloading video and audio (MP3) from YouTube, Facebook, Instagram, TikTok, X and 1,800+ other sites — share a video to AHGrab or paste its link, pick a quality, and the file lands in your gallery. Built on on-device yt-dlp; no account, no ads, no tracking of your name, links or videos. Download page: https://abulhasanatabdullah.github.io/ahgrab-releases/ — `AHGrab.apk` fits almost every phone (Android 8+). Licensed under GPL-3.0; each release includes the full source of that version. Signing certificate SHA-256: `700fc18664489cf2741e39927ccebe1b6e75f1bd546b2422dd925ad2dc4e8507`.
