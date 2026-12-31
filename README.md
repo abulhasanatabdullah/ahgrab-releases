@@ -14,7 +14,7 @@
   ·
   <a href="https://github.com/abulhasanatabdullah/ahgrab-releases/releases/latest">সর্বশেষ রিলিজ</a>
   ·
-  <a href="https://www.virustotal.com/gui/file/2c1f3b253987e2df3ecf7e6b36392d43a63e514b63ea2c2326c36c3c30aa7b0b">VirusTotal: 0/66</a>
+  <a href="https://www.virustotal.com/gui/file/18b09c4df7cf82a8ba742c31d783e1c83d864195747ff6dfaee1fca74576338d">VirusTotal: 0/59</a>
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ Google Play Protect সতর্ক করলে: অ্যাপটা Play Sto
 
 ### নিরাপত্তা যাচাই
 
-- **VirusTotal:** v0.4.5 যাচাই করা হয়েছে 31 Dec 2026-এ — ৬৬টা অ্যান্টিভাইরাসের কেউই ক্ষতিকর বলেনি ([0/66](https://www.virustotal.com/gui/file/2c1f3b253987e2df3ecf7e6b36392d43a63e514b63ea2c2326c36c3c30aa7b0b))।
+- **VirusTotal:** v0.4.6 যাচাই করা হয়েছে 31 Dec 2026-এ — ৫৯টা অ্যান্টিভাইরাসের কেউই ক্ষতিকর বলেনি ([0/59](https://www.virustotal.com/gui/file/18b09c4df7cf82a8ba742c31d783e1c83d864195747ff6dfaee1fca74576338d))।
 - প্রতিটা release একই key দিয়ে sign করা। সেই certificate-এর SHA-256 fingerprint:
 
 ```
