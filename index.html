@@ -260,6 +260,11 @@
 
   <section class="card">
     <h2>নিরাপদ কি না, নিজে মিলিয়ে দেখুন</h2>
+    <div class="proof" id="vt-proof">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6z"/></svg>
+      <p>VirusTotal-এ ৬৬টা অ্যান্টিভাইরাসের কেউই এই ভার্সনটাকে ক্ষতিকর বলেনি (0/66)।
+      <span class="muted">v0.4.5 যাচাই করা হয়েছে 31 Dec 2026-এ। <a href="https://www.virustotal.com/gui/file/2c1f3b253987e2df3ecf7e6b36392d43a63e514b63ea2c2326c36c3c30aa7b0b" rel="noopener">নিজে দেখে নিন</a>।</span></p>
+    </div>
     <div class="proof">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6z"/></svg>
       <p>পুরো সোর্স কোড প্রকাশিত (GPL-3.0) — অ্যাপটা ভেতরে কী করে, যে কেউ দেখে নিতে পারে।
@@ -318,6 +323,7 @@
 fetch('update.json').then(r=>r.json()).then(u=>{
   const mb=b=>(b/1000000).toFixed(1)+' MB';
   document.getElementById('chip-version').textContent='ভার্সন '+u.versionName;
+  if(u.versionName!=='0.4.5'){const v=document.getElementById('vt-proof'); if(v) v.style.display='none';}
   const main=u.apks['arm64-v8a'];
   if(main) document.getElementById('chip-size').textContent=mb(main.sizeBytes);
   for(const k in u.apks){
