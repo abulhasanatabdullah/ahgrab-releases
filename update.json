@@ -1,22 +1,22 @@
 {
-    "versionCode":  12,
-    "versionName":  "0.4.5",
-    "notes":  "ব্রাউজে আগে হোম পাতা, private ট্যাব আরো ভালো, ডাউনলোডের অগ্রগতি ঠিক।",
-    "apks":  {
-                 "arm64-v8a":  {
-                                   "url":  "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.5/SnapGrab.apk",
-                                   "sha256":  "2c1f3b253987e2df3ecf7e6b36392d43a63e514b63ea2c2326c36c3c30aa7b0b",
-                                   "sizeBytes":  24586047
-                               },
-                 "armeabi-v7a":  {
-                                     "url":  "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.5/SnapGrab-purono-phone-32bit.apk",
-                                     "sha256":  "ad59eeeb1670cdcbd1449e3ca4e2f3661e41e9d624d1a5c9e86cf174db0ee06c",
-                                     "sizeBytes":  22944653
-                                 },
-                 "x86_64":  {
-                                "url":  "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.5/SnapGrab-emulator-x86_64.apk",
-                                "sha256":  "b0c7a6d30ae32f99ea879c9896d40653b152553bb048841d779e1d747af3adb5",
-                                "sizeBytes":  24485518
-                            }
-             }
+  "versionCode": 13,
+  "versionName": "0.4.6",
+  "notes": "অ্যাপের নতুন নাম AHGrab। সেটিংসের নিচে OmniPlay-এর লিংক যোগ হয়েছে।",
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/abulhasanatabdullah/ahgrab-releases/releases/download/v0.4.6/AHGrab.apk",
+      "sha256": "18b09c4df7cf82a8ba742c31d783e1c83d864195747ff6dfaee1fca74576338d",
+      "sizeBytes": 24588987
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/abulhasanatabdullah/ahgrab-releases/releases/download/v0.4.6/AHGrab-purono-phone-32bit.apk",
+      "sha256": "e294d2bc32ac79e45a888e0e774831a2319bdbd7f71694f1fb6a09a37037bbd9",
+      "sizeBytes": 22947585
+    },
+    "x86_64": {
+      "url": "https://github.com/abulhasanatabdullah/ahgrab-releases/releases/download/v0.4.6/AHGrab-emulator-x86_64.apk",
+      "sha256": "668f217b6adc80ea924b63725d1b6c101ffd10a5e2c7b1d8d3ce22fbdb349abb",
+      "sizeBytes": 24488474
+    }
+  }
 }
